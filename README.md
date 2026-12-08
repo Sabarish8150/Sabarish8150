@@ -1,38 +1,95 @@
 <div align="center">
 
-# Hi 👋, I'm Sabarish
+<img width="100%" alt="Hi, I'm Sabarish" src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:06B6D4&height=200&section=header&text=Hi%2C%20I'm%20Sabarish&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36" />
 
-**Software Developer · AI Enthusiast · Full Stack Explorer**<br>
-Coimbatore, India
+<img alt="Crafting code with purpose, building scalable software, exploring AI and ML" src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2500&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Crafting+Code+with+Purpose;Building+Scalable+Software;Exploring+AI+%26+ML+Applications;Solving+Real-World+Problems" />
 
-[LinkedIn](https://www.linkedin.com/in/sabarish-k-s/) · [Portfolio](https://sabarishsubramanian.vercel.app/) · [LeetCode](https://leetcode.com/u/SabarishSubramanian/) · [Email](mailto:sabarishsoulz@gmail.com)
+**Product Engineer Intern @ Forceonix · AI & Data Science Graduate**<br>
+Bangalore, India
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sabarish-k-s/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://sabarishsubramanian.vercel.app/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/SabarishSubramanian/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sabarishsoulz@gmail.com)
 
 </div>
 
+## ⭐ What I Bring
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### 🧠 AI and Data
+B.Tech in AI and Data Science (2026), with skills in Python, machine learning and data analysis.
+
+</td>
+<td width="33%" valign="top">
+
+### 🌐 Full Stack
+Web development with Django and React, backed by PostgreSQL and MySQL.
+
+</td>
+<td width="33%" valign="top">
+
+### 💼 Product Work
+Currently a Product Engineer Intern at Forceonix.
+
+</td>
+</tr>
+</table>
+
+## 👨‍💻 About Me
+
 I turn ideas into clean, scalable software that makes real-world tasks easier. I pick up new languages and frameworks quickly, and I enjoy debugging as much as building.
 
-### Now
+- 🔭 Building a **Grade Automation System** and an **Events Portal**
+- 🌱 Deep-diving into **Data Structures & Algorithms**
 
-- Building a **Grade Automation System** and an **Events Portal**
-- Deep-diving into **Data Structures & Algorithms**
+## 🚀 Featured Projects
 
-### Projects
+<table>
+<tr>
+<td width="50%" valign="top">
 
-| Project | What it does |
-| :-- | :-- |
-| **Grade Automation System** | Calculates grades from image-based inputs using AI and Python |
-| [**Events Portal**](https://github.com/Sabarish8150/events_portal) | Manages students' external events, with login and a streamlined UI |
+### 🧮 Grade Automation System
+Calculates grades from image-based inputs using AI and Python.
 
-### Stack
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![AI](https://img.shields.io/badge/AI-6366F1?style=flat-square)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cdjango%2Cgo%2Cphp%2Cjava%2Cc%2Cjs%2Creact%2Chtml%2Ccss%2Cpostgresql%2Cmysql%2Cstreamlit%2Cgit%2Cgithub&theme=dark&perline=8">
-  <img alt="Python, Django, Go, PHP, Java, C, JavaScript, React, HTML, CSS, PostgreSQL, MySQL, Streamlit, Git, GitHub" src="https://skillicons.dev/icons?i=python,django,go,php,java,c,js,react,html,css,postgresql,mysql,streamlit,git,github&theme=light&perline=8">
-</picture>
+</td>
+<td width="50%" valign="top">
 
-### Activity
+### 🎟️ Events Portal
+Manages students' external events, with login and a streamlined UI.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Sabarish8150&theme=github-compact&hide_border=true">
-  <img alt="Sabarish's GitHub contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Sabarish8150&theme=minimal&hide_border=true" width="100%">
-</picture>
+[![View repository](https://img.shields.io/badge/View_repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Sabarish8150/events_portal)
+
+</td>
+</tr>
+</table>
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+**Languages**<br>
+<img alt="Python, Go, PHP, Java, C, JavaScript" src="https://skillicons.dev/icons?i=python,go,php,java,c,js" />
+
+**Web and databases**<br>
+<img alt="Django, React, HTML, CSS, PostgreSQL, MySQL" src="https://skillicons.dev/icons?i=django,react,html,css,postgresql,mysql" />
+
+**Tools**<br>
+<img alt="Git, GitHub" src="https://skillicons.dev/icons?i=git,github" /><br>
+<img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+
+</div>
+
+## 🔥 GitHub Streak
+
+<div align="center">
+<img alt="Sabarish's GitHub contribution streak" src="https://streak-stats.demolab.com?user=Sabarish8150&theme=tokyonight&hide_border=true" />
+</div>
+
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:06B6D4&height=100&section=footer" />
