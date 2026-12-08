@@ -26,7 +26,7 @@ I turn ideas into clean, scalable software that makes real-world tasks easier. I
 ### Stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,django,go,php,java,c,js,react,html,css,postgresql,mysql,streamlit,git,github&theme=dark&perline=8">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cdjango%2Cgo%2Cphp%2Cjava%2Cc%2Cjs%2Creact%2Chtml%2Ccss%2Cpostgresql%2Cmysql%2Cstreamlit%2Cgit%2Cgithub&theme=dark&perline=8">
   <img alt="Python, Django, Go, PHP, Java, C, JavaScript, React, HTML, CSS, PostgreSQL, MySQL, Streamlit, Git, GitHub" src="https://skillicons.dev/icons?i=python,django,go,php,java,c,js,react,html,css,postgresql,mysql,streamlit,git,github&theme=light&perline=8">
 </picture>
 
